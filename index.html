@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Society for Blue Systems | Marine Science & Ocean Literacy Programs</title>
+  <meta name="description" content="Engaging hands-on marine science programs, workshops, and ecological modeling projects for young learners. Empowering the next generation of ocean stewards.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Floating Background Bubbles -->
+  <div class="bubble-container" id="bubble-container"></div>
+
+  <!-- --- Header / Navigation --- -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12C20,13.73 19.45,15.33 18.5,16.65L17.07,15.22C17.66,14.29 18,13.18 18,12A6,6 0 0,0 12,6V4M12,8A4,4 0 0,1 16,12C16,12.78 15.78,13.5 15.4,14.11L13.97,12.68C14,12.47 14,12.24 14,12A2,2 0 0,0 12,10V8M12,12A2,2 0 0,1 10,14C9.76,14 9.53,14 9.32,13.97L7.89,15.4C8.5,15.78 9.22,16 10,16A6,6 0 0,0 16,10H14M12,20V18A6,6 0 0,0 6,12H4A8,8 0 0,1 12,20Z"/>
+        </svg>
+        <span>Society for Blue Systems</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#objectives" class="nav-link">Objectives</a></li>
+          <li><a href="#curriculum" class="nav-link">Curriculum</a></li>
+          <li><a href="#work" class="nav-link">Our Impact</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="apply.html" class="btn btn-primary" id="nav-apply-btn">Apply Now</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- Hero Section --- -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-tag">Marine Science Education</span>
+        <h1>Empowering the Next Generation of Ocean Leaders</h1>
+        <p class="hero-description">
+          We connect students with the science of blue systems. Through immersive, project-based learning, we translate complex ocean chemistry, ecology, and physics into pathways for exploration and conservation.
+        </p>
+        <div class="hero-actions">
+          <a href="apply.html" class="btn btn-primary">Apply for Workshops</a>
+          <a href="#curriculum" class="btn btn-secondary">Explore Curriculum</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="images/hero_ocean.png" alt="Underwater coral reef with sun rays filtering through turquoise ocean water">
+        </div>
+        <div class="floating-badge">
+          <div class="badge-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
+            </svg>
+          </div>
+          <div class="badge-text">
+            <h4>Active Learning</h4>
+            <p>95% Practical Field Studies</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wave-divider">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- --- Core Objectives Section --- -->
+  <section class="section" id="objectives">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Our Vision</span>
+        <h2 class="section-title">Nurturing Scientific Curiosity</h2>
+      </div>
+      
+      <div class="objectives-grid">
+        <!-- Objective 1 -->
+        <div class="objective-card">
+          <div class="objective-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M16.2 7.8l-2 5.6-5.6 2 2-5.6 5.6-2z"/>
+            </svg>
+          </div>
+          <h3>Systemic Exploration</h3>
+          <p>
+            Understanding the ocean not as static water, but as interconnected biological, chemical, and physical systems that drive the global climate.
+          </p>
+        </div>
+
+        <!-- Objective 2 -->
+        <div class="objective-card">
+          <div class="objective-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+          </div>
+          <h3>Practical Field Science</h3>
+          <p>
+            Giving students access to standard scientific instruments—plankton nets, colorimeters, pH meters, and data loggers—to build real research competency.
+          </p>
+        </div>
+
+        <!-- Objective 3 -->
+        <div class="objective-card">
+          <div class="objective-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/>
+            </svg>
+          </div>
+          <h3>Creative Solutions</h3>
+          <p>
+            Encouraging students to think like engineers. From designing marine trash interceptors to modeling thermal expansion, we build creative problem solvers.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Interactive Ocean Depth Widget --- -->
+  <section class="section ocean-widget-section" id="curriculum">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle" style="color: var(--color-coral);">Dynamic Curriculum</span>
+        <h2 class="section-title text-white">Exploring Marine Systems by Depth</h2>
+      </div>
+
+      <div class="ocean-widget-container">
+        <!-- Control slider -->
+        <div class="widget-control">
+          <h3 style="margin-bottom: 1.5rem; font-size: 1.5rem;">Select Exploration Depth</h3>
+          <div class="depth-slider-container">
+            <div class="depth-labels">
+              <span>Surface</span>
+              <span>Abyss</span>
+            </div>
+            <input type="range" min="1" max="3" value="1" class="depth-slider" id="depthSlider" aria-label="Ocean Depth Selector">
+            <div class="depth-zones-ticks">
+              <button class="tick-btn active" onclick="setDepthZone(1)">Sunlight Zone</button>
+              <button class="tick-btn" onclick="setDepthZone(2)">Twilight Zone</button>
+              <button class="tick-btn" onclick="setDepthZone(3)">Midnight Zone</button>
+            </div>
+          </div>
+          <p style="color: var(--color-seafoam); font-size: 0.9rem; margin-top: 2rem; line-height: 1.5;">
+            Our workshops break marine science into three unique study modules corresponding to ocean depths. Adjust the slider above to see what students explore in each module.
+          </p>
+        </div>
+
+        <!-- Dynamic Display Screen -->
+        <div class="widget-display display-sunlight" id="depthDisplay">
+          <div class="display-overlay"></div>
+          <span class="zone-badge" id="zoneBadge">Module A</span>
+          <div class="zone-details">
+            <span class="zone-depth" id="zoneDepth">0 - 200m</span>
+            <h3 class="zone-title" id="zoneTitle">Sunlight Zone (Epipelagic)</h3>
+            <p class="zone-desc" id="zoneDesc">
+              Where light thrives. Students learn about coral reef biodiversity, photosynthesis in microscopic algae, and collect real water samples to test ocean acidity.
+            </p>
+            <div class="zone-curriculum" id="zoneCurriculum">
+              <div class="curriculum-item">
+                <svg width="18" height="18" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Water chemistry and pH monitoring</span>
+              </div>
+              <div class="curriculum-item">
+                <svg width="18" height="18" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Plankton collection and taxonomy under microscopes</span>
+              </div>
+              <div class="curriculum-item">
+                <svg width="18" height="18" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Reef ecosystem food web mapping</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Showcase & Impact Section --- -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Our Record</span>
+        <h2 class="section-title">Showcasing Our Work & Impact</h2>
+      </div>
+
+      <div class="showcase-grid">
+        <!-- Project 1 -->
+        <div class="showcase-card">
+          <div class="showcase-img-wrapper">
+            <img src="images/workshop_activity.png" alt="Children conducting water quality experiments in a bright classroom">
+            <span class="showcase-tag">Workshop</span>
+          </div>
+          <div class="showcase-body">
+            <h3>Summer Marine Chemistry Workshop</h3>
+            <p>
+              Students learned how human carbon emissions affect ocean waters. They conducted acidity tests and modeled the buffer capabilities of coral formations.
+            </p>
+            <div class="showcase-footer">
+              <div class="showcase-stat">
+                <span class="showcase-stat-val" data-target="24">0</span>
+                <span class="showcase-stat-lbl">Kids Engaged</span>
+              </div>
+              <div class="showcase-stat">
+                <span class="showcase-stat-val" data-target="98">0</span>
+                <span class="showcase-stat-lbl">Satisfaction %</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="showcase-card">
+          <div class="showcase-img-wrapper">
+            <img src="images/ocean_cleanup.png" alt="Children on a clean beach learning about plastic recycling and ocean health">
+            <span class="showcase-tag">Field Work</span>
+          </div>
+          <div class="showcase-body">
+            <h3>Coastal Systems Survey & Cleanups</h3>
+            <p>
+              A hands-on ecological audit. Students mapped shoreline plastics, studied tidepool biodiversity, and uploaded their findings to global citizen science portals.
+            </p>
+            <div class="showcase-footer">
+              <div class="showcase-stat">
+                <span class="showcase-stat-val" data-target="150">0</span>
+                <span class="showcase-stat-lbl">Lbs Cleared</span>
+              </div>
+              <div class="showcase-stat">
+                <span class="showcase-stat-val" data-target="32">0</span>
+                <span class="showcase-stat-lbl">Species Logged</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Program Details / FAQ Section --- -->
+  <section class="section details-section" id="faq">
+    <div class="container details-split">
+      <div class="details-visual">
+        <div class="details-image-wrapper">
+          <img src="images/hero_ocean.png" alt="Sunny ocean views representing a safe and inspiring environment">
+        </div>
+        <div class="details-badge">
+          <span>100%</span>
+          <label>Safety Record</label>
+        </div>
+      </div>
+      
+      <div class="details-info">
+        <span class="section-subtitle">Common Inquiries</span>
+        <h2 class="section-title" style="margin-bottom: 2rem;">Information for Parents</h2>
+        
+        <div class="details-accordion">
+          <!-- Accordion 1 -->
+          <div class="accordion-item active">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+              <h3>How is safety managed during outdoor studies?</h3>
+              <span class="accordion-icon">+</span>
+            </div>
+            <div class="accordion-content" style="max-height: 200px;">
+              <div class="accordion-body">
+                Safety is our absolute priority. Outdoor marine workshops maintain a 1:6 instructor-to-student ratio. All field coordinators are certified first-aiders, and activities take place in designated shallow-water zones.
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion 2 -->
+          <div class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+              <h3>What background or gear does my child need?</h3>
+              <span class="accordion-icon">+</span>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                No prior marine biology background is required! We supply all scientific gear, safety vests, microscopes, and workbooks. Your child only needs a hat, reef-safe sunscreen, a water bottle, and a curious mind.
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion 3 -->
+          <div class="accordion-item">
+            <div class="accordion-header" onclick="toggleAccordion(this)">
+              <h3>How can parents track student projects?</h3>
+              <span class="accordion-icon">+</span>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                Each child creates a digital "Blue Systems Portfolio" containing charts of their water tests, photos of micro-plankton, and simple system models they built. This is shared with parents at the end of the workshop.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Testimonials Section --- -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Feedback</span>
+        <h2 class="section-title">What Parents Say About Us</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-quote-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M14 17h3l2-4V7h-6v6h3M6 17h3l2-4V7H5v6h3"/></svg>
+          </div>
+          <p class="testimonial-text">
+            "My daughter came home every day excited about marine biology. She now talks about pH levels and phytoplankton constantly! The teachers were fantastic."
+          </p>
+          <div class="testimonial-user">
+            <div class="user-avatar" style="background-color: var(--color-marine);">ST</div>
+            <div class="user-info">
+              <h4>Sarah T.</h4>
+              <p>Parent of 11-year-old</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="testimonial-quote-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M14 17h3l2-4V7h-6v6h3M6 17h3l2-4V7H5v6h3"/></svg>
+          </div>
+          <p class="testimonial-text">
+            "The hands-on data modeling gave my son a real taste of environmental science. He actually enjoyed plotting salinity levels and seeing trends!"
+          </p>
+          <div class="testimonial-user">
+            <div class="user-avatar" style="background-color: var(--color-coral);">DK</div>
+            <div class="user-info">
+              <h4>David K.</h4>
+              <p>Parent of 14-year-old</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div class="testimonial-quote-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M14 17h3l2-4V7h-6v6h3M6 17h3l2-4V7H5v6h3"/></svg>
+          </div>
+          <p class="testimonial-text">
+            "A wonderfully organized program that mixes coastal exploration with academic rigor. The safety parameters were flawless, giving us complete peace of mind."
+          </p>
+          <div class="testimonial-user">
+            <div class="user-avatar" style="background-color: var(--color-emerald);">EM</div>
+            <div class="user-info">
+              <h4>Elena M.</h4>
+              <p>Parent of 10-year-old</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- CTA Section --- -->
+  <section class="section" style="background: var(--grad-marine); text-align: center; color: #fff; position: relative; overflow: hidden;">
+    <div class="hero-overlay"></div>
+    <div class="container" style="position: relative; z-index: 10;">
+      <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 1rem;">Inspire a Lifetime of Ocean Discovery</h2>
+      <p style="color: var(--color-seafoam); max-width: 600px; margin: 0 auto 2.5rem auto; font-size: 1.1rem;">
+        Spaces in our hands-on workshops are limited to ensure high educational quality and safe field excursions. Submit your application today.
+      </p>
+      <a href="apply.html" class="btn btn-primary">Start Application Form</a>
+    </div>
+  </section>
+
+  <!-- --- Footer --- -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12C20,13.73 19.45,15.33 18.5,16.65L17.07,15.22C17.66,14.29 18,13.18 18,12A6,6 0 0,0 12,6V4M12,8A4,4 0 0,1 16,12C16,12.78 15.78,13.5 15.4,14.11L13.97,12.68C14,12.47 14,12.24 14,12A2,2 0 0,0 12,10V8M12,12A2,2 0 0,1 10,14C9.76,14 9.53,14 9.32,13.97L7.89,15.4C8.5,15.78 9.22,16 10,16A6,6 0 0,0 16,10H14M12,20V18A6,6 0 0,0 6,12H4A8,8 0 0,1 12,20Z"/>
+          </svg>
+          <span>Society for Blue Systems</span>
+        </div>
+        <p>A professional organization dedicated to marine conservation literacy, environmental data systems modeling, and youth field exploration.</p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Programs</h4>
+        <ul class="footer-links">
+          <li><a href="#curriculum">Sunlight (Epipelagic)</a></li>
+          <li><a href="#curriculum">Twilight (Mesopelagic)</a></li>
+          <li><a href="#curriculum">Midnight (Bathypelagic)</a></li>
+          <li><a href="apply.html">Enrollment Details</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Organization</h4>
+        <ul class="footer-links">
+          <li><a href="#objectives">Core Objectives</a></li>
+          <li><a href="#work">Showcase & Impact</a></li>
+          <li><a href="#faq">Parent FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Contact</h4>
+        <ul class="footer-links" style="color: var(--color-seafoam); font-size: 0.9rem;">
+          <li>Email: <a href="mailto:I.U.M.Manikarachchige@soton.ac.uk" style="color: #fff;">I.U.M.Manikarachchige@soton.ac.uk</a></li>
+          <li>Phone: <a href="tel:+94718156655" style="color: #fff;">+94718156655</a></li>
+          <li>Hours: Mon - Fri, 9am - 5pm</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Society for Blue Systems. All rights reserved.</p>
+      <p>Designed for excellence in Marine Stewardship.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

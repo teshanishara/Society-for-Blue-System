@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Application | Society for Blue Systems</title>
+  <meta name="description" content="Apply for Society for Blue Systems workshops. Immersive marine science education for young students.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Floating Background Bubbles -->
+  <div class="bubble-container" id="bubble-container"></div>
+
+  <!-- --- Header / Navigation --- -->
+  <header class="site-header site-header.scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12C20,13.73 19.45,15.33 18.5,16.65L17.07,15.22C17.66,14.29 18,13.18 18,12A6,6 0 0,0 12,6V4M12,8A4,4 0 0,1 16,12C16,12.78 15.78,13.5 15.4,14.11L13.97,12.68C14,12.47 14,12.24 14,12A2,2 0 0,0 12,10V8M12,12A2,2 0 0,1 10,14C9.76,14 9.53,14 9.32,13.97L7.89,15.4C8.5,15.78 9.22,16 10,16A6,6 0 0,0 16,10H14M12,20V18A6,6 0 0,0 6,12H4A8,8 0 0,1 12,20Z"/>
+        </svg>
+        <span>Society for Blue Systems</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+          <li><a href="index.html#objectives" class="nav-link">Objectives</a></li>
+          <li><a href="index.html#curriculum" class="nav-link">Curriculum</a></li>
+          <li><a href="index.html#work" class="nav-link">Our Impact</a></li>
+          <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
+          <li><a href="apply.html" class="btn btn-primary">Apply Now</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- Application Banner --- -->
+  <section class="app-hero">
+    <div class="hero-overlay"></div>
+    <div class="container" style="position: relative; z-index: 10;">
+      <h1 style="font-size: 2.75rem; font-weight: 800; margin-bottom: 0.5rem;">Join the Program</h1>
+      <p style="color: var(--color-seafoam); font-size: 1.1rem;">Complete the details below to apply for a student workshop placement.</p>
+    </div>
+  </section>
+
+  <!-- --- Form Container --- -->
+  <main class="container app-container">
+    <div class="form-wrapper">
+      
+      <!-- Progress Bar Tracker -->
+      <div class="form-steps">
+        <div class="form-step active" id="step-indicator-1">
+          <span class="step-num">1</span>
+          <span class="step-text">Parent Info</span>
+        </div>
+        <div class="form-step" id="step-indicator-2">
+          <span class="step-num">2</span>
+          <span class="step-text">Student Info</span>
+        </div>
+        <div class="form-step" id="step-indicator-3">
+          <span class="step-num">3</span>
+          <span class="step-text">Programs</span>
+        </div>
+        <div class="form-step" id="step-indicator-4">
+          <span class="step-num">4</span>
+          <span class="step-text">Safety & Submit</span>
+        </div>
+      </div>
+
+      <!-- Main Form Element -->
+      <form id="applicationForm" class="form-body" novalidate>
+        
+        <!-- STEP 1: Parent Info -->
+        <div class="form-panel active" id="panel-1">
+          <h3>Step 1: Parent or Guardian Contact Information</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="parentFirstName">First Name *</label>
+              <input type="text" id="parentFirstName" required placeholder="e.g. Sarah">
+            </div>
+            <div class="form-group">
+              <label for="parentLastName">Last Name *</label>
+              <input type="text" id="parentLastName" required placeholder="e.g. Thomas">
+            </div>
+            <div class="form-group">
+              <label for="parentEmail">Email Address * <span style="font-size: 0.75rem; color: var(--color-seafoam); font-weight: normal; margin-left: 5px;">(All responses will be sent to this email)</span></label>
+              <input type="email" id="parentEmail" required placeholder="e.g. sarah.thomas@example.com">
+            </div>
+            <div class="form-group">
+              <label for="parentPhone">Phone Number *</label>
+              <input type="tel" id="parentPhone" required placeholder="e.g. +94718156655">
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2: Student Info -->
+        <div class="form-panel" id="panel-2">
+          <h3>Step 2: Student Details</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="childFirstName">Student's First Name *</label>
+              <input type="text" id="childFirstName" required placeholder="e.g. Jamie">
+            </div>
+            <div class="form-group">
+              <label for="childLastName">Student's Last Name *</label>
+              <input type="text" id="childLastName" required placeholder="e.g. Thomas">
+            </div>
+            <div class="form-group">
+              <label for="childAge">Age *</label>
+              <input type="number" id="childAge" min="8" max="18" required placeholder="e.g. 12">
+            </div>
+            <div class="form-group">
+              <label for="childGrade">Grade Level *</label>
+              <select id="childGrade" required>
+                <option value="" disabled selected>Select Grade</option>
+                <option value="4">4th Grade</option>
+                <option value="5">5th Grade</option>
+                <option value="6">6th Grade</option>
+                <option value="7">7th Grade</option>
+                <option value="8">8th Grade</option>
+                <option value="9">9th Grade</option>
+                <option value="10">10th Grade</option>
+                <option value="11">11th Grade</option>
+                <option value="12">12th Grade</option>
+              </select>
+            </div>
+            <div class="form-group form-full">
+              <label for="childInterests">Interests or Hobbies (Science, Coding, Outdoors, etc.)</label>
+              <textarea id="childInterests" rows="3" placeholder="Briefly describe what sparks your child's interest in the oceans..."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Programs -->
+        <div class="form-panel" id="panel-3">
+          <h3>Step 3: Choose Marine Module</h3>
+          <p style="color: #526b88; font-size: 0.95rem; margin-bottom: 2rem;">Select the study module corresponding to your child's interest depth:</p>
+          <div class="form-grid">
+            <div class="form-group form-full">
+              <label for="selectedModule">Select Module *</label>
+              <select id="selectedModule" required>
+                <option value="" disabled selected>Choose module...</option>
+                <option value="sunlight">Module A: Sunlight Zone (Sunlight reef dynamics, Plankton sampling)</option>
+                <option value="twilight">Module B: Twilight Zone (Bioluminescence, Temperature dynamics)</option>
+                <option value="midnight">Module C: Midnight Zone (Deep-sea structures, Flow currents simulation)</option>
+              </select>
+            </div>
+            <div class="form-group form-full">
+              <label for="academicTerms">Preferred Session Term *</label>
+              <select id="academicTerms" required>
+                <option value="" disabled selected>Select term...</option>
+                <option value="summer-1">Summer Session 1 (July 6 – July 17)</option>
+                <option value="summer-2">Summer Session 2 (August 3 – August 14)</option>
+                <option value="autumn-weekend">Autumn Weekend Series (Saturdays, Sept – Oct)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 4: Safety & Submit -->
+        <div class="form-panel" id="panel-4">
+          <h3>Step 4: Safety Details & Consent</h3>
+          <div class="form-grid">
+            <div class="form-group form-full">
+              <label for="medicalConcerns">Medical Conditions, Allergies, or Dietary Needs</label>
+              <textarea id="medicalConcerns" rows="3" placeholder="Please list any allergies or medical details our coordinators should be aware of..."></textarea>
+            </div>
+            
+            <div class="form-group form-full checkbox-group">
+              <input type="checkbox" id="fieldTripConsent" required>
+              <label for="fieldTripConsent">
+                I hereby grant consent for my child to participate in supervised coastal field studies and environmental water sampling programs organized by the Society for Blue Systems. *
+              </label>
+            </div>
+
+            <div class="form-group form-full checkbox-group">
+              <input type="checkbox" id="mediaWaiver" required>
+              <label for="mediaWaiver">
+                I consent to educational project photos (showing lab work or field sample collecting) containing my child being shared in our private student newsletters and secure portfolios. *
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="form-actions">
+          <button type="button" class="btn btn-outline" id="prevBtn" style="visibility: hidden;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            Back
+          </button>
+          
+          <button type="button" class="btn btn-primary" id="nextBtn">
+            Next
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </form>
+
+      <!-- SUCCESS SCREEN -->
+      <div id="successPanel" class="form-body success-screen" style="display: none;">
+        <div class="success-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+        </div>
+        <h3>Application Received!</h3>
+        <p>
+          Thank you for applying. We have received your application for the Society for Blue Systems workshops. Our education coordinator will review the details and reach out to you within 3 business days to confirm placement.
+        </p>
+        <a href="index.html" class="btn btn-outline">Back to Homepage</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- --- Footer --- -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12C20,13.73 19.45,15.33 18.5,16.65L17.07,15.22C17.66,14.29 18,13.18 18,12A6,6 0 0,0 12,6V4M12,8A4,4 0 0,1 16,12C16,12.78 15.78,13.5 15.4,14.11L13.97,12.68C14,12.47 14,12.24 14,12A2,2 0 0,0 12,10V8M12,12A2,2 0 0,1 10,14C9.76,14 9.53,14 9.32,13.97L7.89,15.4C8.5,15.78 9.22,16 10,16A6,6 0 0,0 16,10H14M12,20V18A6,6 0 0,0 6,12H4A8,8 0 0,1 12,20Z"/>
+          </svg>
+          <span>Society for Blue Systems</span>
+        </div>
+        <p>A professional organization dedicated to marine conservation literacy, environmental data systems modeling, and youth field exploration.</p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Programs</h4>
+        <ul class="footer-links">
+          <li><a href="index.html#curriculum">Sunlight (Epipelagic)</a></li>
+          <li><a href="index.html#curriculum">Twilight (Mesopelagic)</a></li>
+          <li><a href="index.html#curriculum">Midnight (Bathypelagic)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Organization</h4>
+        <ul class="footer-links">
+          <li><a href="index.html#objectives">Core Objectives</a></li>
+          <li><a href="index.html#work">Showcase & Impact</a></li>
+          <li><a href="index.html#faq">Parent FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Contact</h4>
+        <ul class="footer-links" style="color: var(--color-seafoam); font-size: 0.9rem;">
+          <li>Email: <a href="mailto:I.U.M.Manikarachchige@soton.ac.uk" style="color: #fff;">I.U.M.Manikarachchige@soton.ac.uk</a></li>
+          <li>Phone: <a href="tel:+94718156655" style="color: #fff;">+94718156655</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Society for Blue Systems. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
