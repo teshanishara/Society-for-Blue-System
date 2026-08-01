@@ -372,10 +372,39 @@ function initMultiStepForm() {
       currentStep++;
       showStep(currentStep);
     } else {
-      // Final Submit
-      form.style.display = 'none';
-      successPanel.style.display = 'block';
-      successPanel.scrollIntoView({ behavior: 'smooth' });
+      // Final Submit via AJAX
+      nextBtn.disabled = true;
+      nextBtn.textContent = 'Submitting...';
+
+      const formData = new FormData(form);
+
+      fetch("https://formsubmit.co/ajax/I.U.M.Manikarachchige@soton.ac.uk", {
+        method: "POST",
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      })
+      .then(response => {
+        if (response.ok) {
+          return response.json();
+        }
+        throw new Error('Network response was not ok.');
+      })
+      .then(data => {
+        form.style.display = 'none';
+        successPanel.style.display = 'block';
+        successPanel.scrollIntoView({ behavior: 'smooth' });
+      })
+      .catch(error => {
+        console.error('Error submitting form:', error);
+        alert('There was an error submitting your application. Please try again or contact us directly at I.U.M.Manikarachchige@soton.ac.uk.');
+        nextBtn.disabled = false;
+        nextBtn.innerHTML = `
+          Submit Application
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+        `;
+      });
     }
   });
 

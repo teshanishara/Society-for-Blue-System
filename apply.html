@@ -74,7 +74,7 @@
       </div>
 
       <!-- Main Form Element -->
-      <form id="applicationForm" class="form-body" novalidate>
+      <form action="https://formsubmit.co/I.U.M.Manikarachchige@soton.ac.uk" method="POST" id="applicationForm" class="form-body" novalidate>
         
         <!-- STEP 1: Parent Info -->
         <div class="form-panel active" id="panel-1">
@@ -82,19 +82,19 @@
           <div class="form-grid">
             <div class="form-group">
               <label for="parentFirstName">First Name *</label>
-              <input type="text" id="parentFirstName" required placeholder="e.g. Sarah">
+              <input type="text" id="parentFirstName" name="Parent First Name" required placeholder="e.g. Sarah">
             </div>
             <div class="form-group">
               <label for="parentLastName">Last Name *</label>
-              <input type="text" id="parentLastName" required placeholder="e.g. Thomas">
+              <input type="text" id="parentLastName" name="Parent Last Name" required placeholder="e.g. Thomas">
             </div>
             <div class="form-group">
               <label for="parentEmail">Email Address * <span style="font-size: 0.75rem; color: var(--color-seafoam); font-weight: normal; margin-left: 5px;">(All responses will be sent to this email)</span></label>
-              <input type="email" id="parentEmail" required placeholder="e.g. sarah.thomas@example.com">
+              <input type="email" id="parentEmail" name="Parent Email" required placeholder="e.g. sarah.thomas@example.com">
             </div>
             <div class="form-group">
               <label for="parentPhone">Phone Number *</label>
-              <input type="tel" id="parentPhone" required placeholder="e.g. +94718156655">
+              <input type="tel" id="parentPhone" name="Parent Phone" required placeholder="e.g. +94718156655">
             </div>
           </div>
         </div>
@@ -105,19 +105,19 @@
           <div class="form-grid">
             <div class="form-group">
               <label for="childFirstName">Student's First Name *</label>
-              <input type="text" id="childFirstName" required placeholder="e.g. Jamie">
+              <input type="text" id="childFirstName" name="Student First Name" required placeholder="e.g. Jamie">
             </div>
             <div class="form-group">
               <label for="childLastName">Student's Last Name *</label>
-              <input type="text" id="childLastName" required placeholder="e.g. Thomas">
+              <input type="text" id="childLastName" name="Student Last Name" required placeholder="e.g. Thomas">
             </div>
             <div class="form-group">
               <label for="childAge">Age *</label>
-              <input type="number" id="childAge" min="8" max="18" required placeholder="e.g. 12">
+              <input type="number" id="childAge" name="Student Age" min="8" max="18" required placeholder="e.g. 12">
             </div>
             <div class="form-group">
               <label for="childGrade">Grade Level *</label>
-              <select id="childGrade" required>
+              <select id="childGrade" name="Student Grade" required>
                 <option value="" disabled selected>Select Grade</option>
                 <option value="4">4th Grade</option>
                 <option value="5">5th Grade</option>
@@ -132,7 +132,7 @@
             </div>
             <div class="form-group form-full">
               <label for="childInterests">Interests or Hobbies (Science, Coding, Outdoors, etc.)</label>
-              <textarea id="childInterests" rows="3" placeholder="Briefly describe what sparks your child's interest in the oceans..."></textarea>
+              <textarea id="childInterests" name="Student Interests" rows="3" placeholder="Briefly describe what sparks your child's interest in the oceans..."></textarea>
             </div>
           </div>
         </div>
@@ -144,7 +144,7 @@
           <div class="form-grid">
             <div class="form-group form-full">
               <label for="selectedModule">Select Module *</label>
-              <select id="selectedModule" required>
+              <select id="selectedModule" name="Selected Module" required>
                 <option value="" disabled selected>Choose module...</option>
                 <option value="sunlight">Module A: Sunlight Zone (Sunlight reef dynamics, Plankton sampling)</option>
                 <option value="twilight">Module B: Twilight Zone (Bioluminescence, Temperature dynamics)</option>
@@ -153,7 +153,7 @@
             </div>
             <div class="form-group form-full">
               <label for="academicTerms">Preferred Session Term *</label>
-              <select id="academicTerms" required>
+              <select id="academicTerms" name="Preferred Session Term" required>
                 <option value="" disabled selected>Select term...</option>
                 <option value="summer-1">Summer Session 1 (July 6 – July 17)</option>
                 <option value="summer-2">Summer Session 2 (August 3 – August 14)</option>
@@ -169,18 +169,18 @@
           <div class="form-grid">
             <div class="form-group form-full">
               <label for="medicalConcerns">Medical Conditions, Allergies, or Dietary Needs</label>
-              <textarea id="medicalConcerns" rows="3" placeholder="Please list any allergies or medical details our coordinators should be aware of..."></textarea>
+              <textarea id="medicalConcerns" name="Medical/Allergy Concerns" rows="3" placeholder="Please list any allergies or medical details our coordinators should be aware of..."></textarea>
             </div>
             
             <div class="form-group form-full checkbox-group">
-              <input type="checkbox" id="fieldTripConsent" required>
+              <input type="checkbox" id="fieldTripConsent" name="Field Trip Consent" required>
               <label for="fieldTripConsent">
                 I hereby grant consent for my child to participate in supervised coastal field studies and environmental water sampling programs organized by the Society for Blue Systems. *
               </label>
             </div>
 
             <div class="form-group form-full checkbox-group">
-              <input type="checkbox" id="mediaWaiver" required>
+              <input type="checkbox" id="mediaWaiver" name="Media Consent" required>
               <label for="mediaWaiver">
                 I consent to educational project photos (showing lab work or field sample collecting) containing my child being shared in our private student newsletters and secure portfolios. *
               </label>
